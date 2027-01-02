@@ -1,4 +1,4 @@
-# Dial list — 2027-01-01
+# Dial list — 2027-01-02
 
 816 leads · 428 with a logged outcome · 388 never called
 
